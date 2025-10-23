@@ -7,5 +7,5 @@
   "linked": [],
   "access": "public",
   "updateInternalDependencies": "patch",
-  "ignore": ["@comneed/nextjs-app"]
+  "ignore": ["@comneed/nextjs-app", "@comneed/react-app", "@comneed/vue-app", "@comneed/nestjs-app"]
 }

@@ -1,6 +1,6 @@
 {
   "name": "@comneed/textby",
-  "version": "0.0.0",
+  "version": "0.0.2",
   "description": "LLM-friendly markdown generator with LiquidJS templates",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

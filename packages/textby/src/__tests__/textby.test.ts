@@ -138,7 +138,7 @@ describe('TextBy', () => {
       const result = await textby.render({
         template: templatePath,
         data: {
-          name: 'Jongmyeong Yu',
+          name: 'John Doe',
           skillCategories: [
             {
               category: 'Frontend',
@@ -162,7 +162,7 @@ describe('TextBy', () => {
         },
       });
 
-      expect(result).toContain('# Jongmyeong Yu');
+      expect(result).toContain('# John Doe');
       expect(result).toContain('### Frontend');
       expect(result).toContain('React, Next.js');
       expect(result).toContain('### Backend');
@@ -247,8 +247,8 @@ describe('TextBy', () => {
   describe('JSON 데이터 처리', () => {
     it('JSON 객체를 마크다운으로 변환', async () => {
       const jsonData = {
-        name: 'Jongmyeong Yu',
-        email: 'jongmyeong@example.com',
+        name: 'John Doe',
+        email: 'john@example.com',
         skills: ['JavaScript', 'TypeScript', 'React'],
         experience: [
           {
@@ -281,8 +281,8 @@ describe('TextBy', () => {
         data: jsonData,
       });
 
-      expect(result).toContain('# Jongmyeong Yu');
-      expect(result).toContain('**Email**: jongmyeong@example.com');
+      expect(result).toContain('# John Doe');
+      expect(result).toContain('**Email**: john@example.com');
       expect(result).toContain('JavaScript, TypeScript, React');
       expect(result).toContain('**Company A** - Frontend Developer (2020-2022)');
       expect(result).toContain('**Company B** - Full Stack Developer (2022-Present)');
