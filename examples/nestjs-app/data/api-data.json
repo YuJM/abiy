@@ -1,0 +1,86 @@
+{
+  "apiName": "User Management",
+  "version": "1.0.0",
+  "description": "RESTful API for user management with authentication",
+  "baseUrl": "https://api.example.com/v1",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/users",
+      "description": "Retrieve all users",
+      "parameters": [
+        {
+          "name": "page",
+          "type": "number",
+          "required": false,
+          "description": "Page number for pagination"
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "description": "Number of results per page"
+        }
+      ],
+      "response": "{\n  \"users\": [...],\n  \"total\": 100\n}"
+    },
+    {
+      "method": "GET",
+      "path": "/users/:id",
+      "description": "Retrieve a specific user by ID",
+      "parameters": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "description": "User ID"
+        }
+      ],
+      "response": "{\n  \"id\": \"123\",\n  \"name\": \"John Doe\",\n  \"email\": \"john@example.com\"\n}"
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "description": "Create a new user",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "description": "User's full name"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "required": true,
+          "description": "User's email address"
+        },
+        {
+          "name": "password",
+          "type": "string",
+          "required": true,
+          "description": "User's password (min 8 characters)"
+        }
+      ],
+      "response": "{\n  \"id\": \"124\",\n  \"name\": \"Jane Doe\",\n  \"email\": \"jane@example.com\"\n}"
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "400",
+      "message": "Bad Request - Invalid parameters"
+    },
+    {
+      "code": "401",
+      "message": "Unauthorized - Authentication required"
+    },
+    {
+      "code": "404",
+      "message": "Not Found - Resource does not exist"
+    },
+    {
+      "code": "500",
+      "message": "Internal Server Error"
+    }
+  ]
+}

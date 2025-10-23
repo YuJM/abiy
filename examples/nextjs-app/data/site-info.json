@@ -1,0 +1,35 @@
+{
+  "title": "TextBy Documentation",
+  "description": "Comprehensive documentation for TextBy monorepo packages",
+  "url": "http://localhost:3002",
+  "features": [
+    {
+      "name": "TextBy Integration",
+      "description": "Generate LLM-friendly documentation from JSON data"
+    },
+    {
+      "name": "Monorepo Structure",
+      "description": "Organized packages and apps with Turborepo"
+    },
+    {
+      "name": "TypeScript Support",
+      "description": "Full type safety across all packages"
+    },
+    {
+      "name": "Hot Module Replacement",
+      "description": "Fast development with instant updates"
+    }
+  ],
+  "techStack": [
+    "Next.js 14",
+    "React 18",
+    "TypeScript",
+    "Turborepo",
+    "pnpm",
+    "@comneed/textby"
+  ],
+  "contact": {
+    "email": "hello@comneed.dev",
+    "github": "https://github.com/comneed"
+  }
+}
